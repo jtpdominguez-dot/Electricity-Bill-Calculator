@@ -1,0 +1,7 @@
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\bin\Debug\ElectricityBillCalculator.exe.config
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\bin\Debug\ElectricityBillCalculator.exe
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\bin\Debug\ElectricityBillCalculator.pdb
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\obj\Debug\ElectricityBillCalculator.csproj.AssemblyReference.cache
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\obj\Debug\ElectricityBillCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\obj\Debug\ElectricityBillCalculator.exe
+C:\Users\Junnie\source\repos\ElectricityBillCalculator\ElectricityBillCalculator\obj\Debug\ElectricityBillCalculator.pdb
